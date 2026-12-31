@@ -1,24 +1,444 @@
-[
-  {
-    "id": 1,
-    "question": "If f(x) = x^2 - 4x + 3, then the value of f(2) is:",
-    "options": {
-      "a": "-1",
-      "b": "0",
-      "c": "1",
-      "d": "5"
-    },
-    "answer": "a"
+{
+  "title": "EAPCET Mathematics Mock Question Paper (80 MCQs — High Difficulty)",
+  "total_questions": 80,
+  "maximum_marks": 80,
+  "duration_minutes": 90,
+  "marking_scheme": {
+    "correct": 1,
+    "incorrect": 0,
+    "unattempted": 0
   },
-  {
-    "id": 2,
-    "question": "The slope of the tangent to the curve y = sin(x) at x = 0 is:",
-    "options": {
-      "a": "0",
-      "b": "1",
-      "c": "-1",
-      "d": "undefined"
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Matrices",
+      "question": "Let U be an upper triangular matrix of order 3 × 3 given by U = [[1, 2, 3], [0, -1, 4], [0, 0, 1]]. If the sum of all elements of U⁻¹ is S, then S equals:",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "2",
+        "D": "-1"
+      },
+      "answer": "B",
+      "solution": "Step 1: Given U = [[1, 2, 3], [0, -1, 4], [0, 0, 1]], compute det(U) = 1 × (-1) × 1 = -1. Step 2: Co-factors of U: C₁₁ = -1, C₁₂ = 0, C₁₃ = 0; C₂₁ = -2, C₂₂ = 1, C₂₃ = 0; C₃₁ = 11, C₃₂ = -4, C₃₃ = -1. Step 3: adj(U) = [[-1, -2, 11], [0, 1, -4], [0, 0, -1]], so U⁻¹ = adj(U)/(-1) = [[1, 2, -11], [0, -1, 4], [0, 0, 1]]. Step 4: Sum of all elements S = 1 + 2 − 11 + 0 − 1 + 4 + 0 + 0 + 1 = 0.",
+      "solution_steps": [
+        "Step 1: Given U = [[1, 2, 3], [0, -1, 4], [0, 0, 1]], compute det(U) = 1 × (-1) × 1 = -1.",
+        "Step 2: Co-factors of U: C₁₁ = -1, C₁₂ = 0, C₁₃ = 0; C₂₁ = -2, C₂₂ = 1, C₂₃ = 0; C₃₁ = 11, C₃₂ = -4, C₃₃ = -1.",
+        "Step 3: adj(U) = [[-1, -2, 11], [0, 1, -4], [0, 0, -1]], so U⁻¹ = adj(U)/(-1) = [[1, 2, -11], [0, -1, 4], [0, 0, 1]].",
+        "Step 4: Sum of all elements S = 1 + 2 − 11 + 0 − 1 + 4 + 0 + 0 + 1 = 0."
+      ]
     },
-    "answer": "b"
-  }
-]
+    {
+      "id": 2,
+      "topic": "Matrices",
+      "question": "Let M be a 3 × 3 non-singular matrix such that det(M) = α. If M⁻¹ adj(adj(M)) = kI, where I is the 3 × 3 identity matrix, then k equals:",
+      "options": {
+        "A": "α",
+        "B": "α²",
+        "C": "α³",
+        "D": "1/α"
+      },
+      "answer": "A",
+      "solution": "Step 1: For a non-singular n × n matrix M, adj(adj(M)) = det(M)^(n−2) M. For n = 3 and det(M) = α, adj(adj(M)) = αM. Step 2: Substitute into the expression: M⁻¹ adj(adj(M)) = M⁻¹(αM) = α(M⁻¹M) = αI. Step 3: Comparing with kI yields k = α.",
+      "solution_steps": [
+        "Step 1: For a non-singular n × n matrix M, adj(adj(M)) = det(M)^(n−2) M. For n = 3 and det(M) = α, adj(adj(M)) = αM.",
+        "Step 2: Substitute into the expression: M⁻¹ adj(adj(M)) = M⁻¹(αM) = α(M⁻¹M) = αI.",
+        "Step 3: Comparing with kI yields k = α."
+      ]
+    },
+    {
+      "id": 3,
+      "topic": "Matrices",
+      "question": "If A = [[1, a], [0, 1]], then Aⁿ − Aⁿ⁻¹ equals:",
+      "options": {
+        "A": "[[0, a], [0, 0]]",
+        "B": "[[0, aⁿ⁻¹], [0, 0]]",
+        "C": "[[0, aⁿ], [0, 0]]",
+        "D": "[[1, 0], [0, 1]]"
+      },
+      "answer": "A",
+      "solution": "Step 1: By matrix multiplication and induction, Aⁿ = [[1, na], [0, 1]] and Aⁿ⁻¹ = [[1, (n − 1)a], [0, 1]]. Step 2: Subtracting gives Aⁿ − Aⁿ⁻¹ = [[0, na − (n − 1)a], [0, 0]] = [[0, a], [0, 0]].",
+      "solution_steps": [
+        "Step 1: By matrix multiplication and induction, Aⁿ = [[1, na], [0, 1]] and Aⁿ⁻¹ = [[1, (n − 1)a], [0, 1]].",
+        "Step 2: Subtracting gives Aⁿ − Aⁿ⁻¹ = [[0, na − (n − 1)a], [0, 0]] = [[0, a], [0, 0]]."
+      ]
+    },
+    {
+      "id": 4,
+      "topic": "Matrices",
+      "question": "Let A and B be two 3 × 3 real symmetric matrices such that AB = BA. Which of the following statements is ALWAYS true?",
+      "options": {
+        "A": "AB is skew-symmetric",
+        "B": "A² + B² is skew-symmetric",
+        "C": "AB is symmetric",
+        "D": "A − B is the identity matrix"
+      },
+      "answer": "C",
+      "solution": "Step 1: Since A and B are symmetric, Aᵀ = A and Bᵀ = B. Step 2: Taking the transpose of AB: (AB)ᵀ = BᵀAᵀ = BA = AB (since AB = BA). Thus AB is symmetric.",
+      "solution_steps": [
+        "Step 1: Since A and B are symmetric, Aᵀ = A and Bᵀ = B.",
+        "Step 2: Taking the transpose of AB: (AB)ᵀ = BᵀAᵀ = BA = AB (since AB = BA). Thus AB is symmetric."
+      ]
+    },
+    {
+      "id": 5,
+      "topic": "Matrices",
+      "question": "If A = [[0, 1], [-1, 0]], then A⁸¹ equals:",
+      "options": {
+        "A": "I",
+        "B": "−I",
+        "C": "A",
+        "D": "−A"
+      },
+      "answer": "C",
+      "solution": "Step 1: Compute A² = [[0, 1], [-1, 0]][[0, 1], [-1, 0]] = [[-1, 0], [0, -1]] = −I. Step 2: Hence A⁴ = (−I)² = I, so A⁸¹ = (A⁴)²⁰ · A = I²⁰ · A = A.",
+      "solution_steps": [
+        "Step 1: Compute A² = [[0, 1], [-1, 0]][[0, 1], [-1, 0]] = [[-1, 0], [0, -1]] = −I.",
+        "Step 2: Hence A⁴ = (−I)² = I, so A⁸¹ = (A⁴)²⁰ · A = I²⁰ · A = A."
+      ]
+    },
+    {
+      "id": 6,
+      "topic": "Matrices",
+      "question": "Let A be a 3 × 3 matrix such that A² = 2A − I, where I is the identity matrix. For any integer n ≥ 1, Aⁿ equals:",
+      "options": {
+        "A": "nA − (n − 1)I",
+        "B": "2ⁿ⁻¹A − I",
+        "C": "nA + I",
+        "D": "2ⁿA − (n − 1)I"
+      },
+      "answer": "A",
+      "solution": "Step 1: For n = 1: 1·A − 0·I = A. For n = 2: 2A − I = A². Step 2: Multiplying A² = 2A − I by A gives A³ = 2A² − A = 2(2A − I) − A = 3A − 2I. Step 3: By mathematical induction, Aⁿ = nA − (n − 1)I.",
+      "solution_steps": [
+        "Step 1: For n = 1: 1·A − 0·I = A. For n = 2: 2A − I = A².",
+        "Step 2: Multiplying A² = 2A − I by A gives A³ = 2A² − A = 2(2A − I) − A = 3A − 2I.",
+        "Step 3: By mathematical induction, Aⁿ = nA − (n − 1)I."
+      ]
+    },
+    {
+      "id": 7,
+      "topic": "Matrices",
+      "question": "Let A = [[1, 2], [3, 4]] and B = [[a, -2], [c, d]] such that AB = BA. If a + d = 5, then d − a equals:",
+      "options": {
+        "A": "3",
+        "B": "-3",
+        "C": "1",
+        "D": "-1"
+      },
+      "answer": "B",
+      "solution": "Step 1: AB = [[a + 2c, -2 + 2d], [3a + 4c, -6 + 4d]] and BA = [[a − 6, 2a − 8], [c + 3d, 2c + 4d]]. Step 2: Equating (1,1) entries: a + 2c = a − 6 ⇒ c = -3. Step 3: Equating (1,2) entries: -2 + 2d = 2a − 8 ⇒ 2(d − a) = -6 ⇒ d − a = -3.",
+      "solution_steps": [
+        "Step 1: AB = [[a + 2c, -2 + 2d], [3a + 4c, -6 + 4d]] and BA = [[a − 6, 2a − 8], [c + 3d, 2c + 4d]].",
+        "Step 2: Equating (1,1) entries: a + 2c = a − 6 ⇒ c = -3.",
+        "Step 3: Equating (1,2) entries: -2 + 2d = 2a − 8 ⇒ 2(d − a) = -6 ⇒ d − a = -3."
+      ]
+    },
+    {
+      "id": 8,
+      "topic": "Matrices",
+      "question": "If matrix A = [[cos θ, sin θ], [-sin θ, cos θ]] satisfies AAᵀ = I, then for what value of θ is A orthogonal?",
+      "options": {
+        "A": "θ = 0 only",
+        "B": "θ = π/2 only",
+        "C": "All real values of θ",
+        "D": "No real values of θ"
+      },
+      "answer": "C",
+      "solution": "Step 1: AAᵀ = [[cos² θ + sin² θ, -cos θ sin θ + sin θ cos θ], [-sin θ cos θ + cos θ sin θ, sin² θ + cos² θ]] = [[1, 0], [0, 1]] = I. Step 2: Since cos² θ + sin² θ = 1 holds identically, A is orthogonal for all real values of θ.",
+      "solution_steps": [
+        "Step 1: AAᵀ = [[cos² θ + sin² θ, -cos θ sin θ + sin θ cos θ], [-sin θ cos θ + cos θ sin θ, sin² θ + cos² θ]] = [[1, 0], [0, 1]] = I.",
+        "Step 2: Since cos² θ + sin² θ = 1 holds identically, A is orthogonal for all real values of θ."
+      ]
+    },
+    {
+      "id": 9,
+      "topic": "Determinants",
+      "question": "If a, b, c are distinct real numbers and the system of linear equations x + ay + a²z = 0, x + by + b²z = 0, x + cy + c²z = 0 has a non-trivial solution, then det([[1, a, a²], [1, b, b²], [1, c, c²]]) must equal:",
+      "options": {
+        "A": "1",
+        "B": "-1",
+        "C": "0",
+        "D": "a + b + c"
+      },
+      "answer": "C",
+      "solution": "Step 1: A homogeneous linear system AX = O has a non-trivial solution if and only if det(A) = 0. Step 2: Thus det([[1, a, a²], [1, b, b²], [1, c, c²]]) = 0.",
+      "solution_steps": [
+        "Step 1: A homogeneous linear system AX = O has a non-trivial solution if and only if det(A) = 0.",
+        "Step 2: Thus det([[1, a, a²], [1, b, b²], [1, c, c²]]) = 0."
+      ]
+    },
+    {
+      "id": 10,
+      "topic": "Determinants",
+      "question": "Let Δ(x) = det([[1, cos x, 1 − cos x], [1 + sin x, cos x, 1 + sin x − cos x], [sin x, sin x, sin x]]). Then ∫₀^(π/2) Δ(x) dx equals:",
+      "options": {
+        "A": "1/2",
+        "B": "-1/3",
+        "C": "0",
+        "D": "1"
+      },
+      "answer": "B",
+      "solution": "Step 1: Apply C₃ → C₃ − C₁ + C₂: Column 3 becomes [0, 0, sin x]ᵀ. Step 2: Expanding along C₃: Δ(x) = sin x (cos x − cos x(1 + sin x)) = −sin² x cos x. Step 3: Integrating: ∫₀^(π/2) (−sin² x cos x) dx = [−sin³ x / 3]₀^(π/2) = -1/3.",
+      "solution_steps": [
+        "Step 1: Apply C₃ → C₃ − C₁ + C₂: Column 3 becomes [0, 0, sin x]ᵀ.",
+        "Step 2: Expanding along C₃: Δ(x) = sin x (cos x − cos x(1 + sin x)) = −sin² x cos x.",
+        "Step 3: Integrating: ∫₀^(π/2) (−sin² x cos x) dx = [−sin³ x / 3]₀^(π/2) = -1/3."
+      ]
+    },
+    {
+      "id": 11,
+      "topic": "Determinants",
+      "question": "If p, q, r are the roots of the equation x³ − 6x² + 11x − 6 = 0, then the value of the determinant det([[p, q, r], [q, r, p], [r, p, q]]) is:",
+      "options": {
+        "A": "-18",
+        "B": "6",
+        "C": "12",
+        "D": "0"
+      },
+      "answer": "A",
+      "solution": "Step 1: By Vieta's formulas for x³ − 6x² + 11x − 6 = 0: p + q + r = 6 and pq + qr + rp = 11. Step 2: Then p² + q² + r² = (p + q + r)² − 2(pq + qr + rp) = 36 − 22 = 14. Step 3: The circulant determinant equals −(p + q + r)(p² + q² + r² − pq − qr − rp) = -6(14 − 11) = -18.",
+      "solution_steps": [
+        "Step 1: By Vieta's formulas for x³ − 6x² + 11x − 6 = 0: p + q + r = 6 and pq + qr + rp = 11.",
+        "Step 2: Then p² + q² + r² = (p + q + r)² − 2(pq + qr + rp) = 36 − 22 = 14.",
+        "Step 3: The circulant determinant equals −(p + q + r)(p² + q² + r² − pq − qr − rp) = -6(14 − 11) = -18."
+      ]
+    },
+    {
+      "id": 12,
+      "topic": "Determinants",
+      "question": "Let ω ≠ 1 be a complex cube root of unity. The value of the determinant D = det([[1, 1 + i + ω², ω²], [1 − i, -1, ω² − 1], [-i, -i + ω − 1, -1]]) is:",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "i",
+        "D": "ω"
+      },
+      "answer": "A",
+      "solution": "Step 1: Expand along Row 1 using ω³ = 1 and 1 + ω + ω² = 0: Step 2: Term 1: 1 · [1 − (ω² − 1)(-i + ω − 1)] = -2 − i + iω². Step 3: Term 2: -(1 + i + ω²)[-(1 − i) + i(ω² − 1)] = 1 + 2ω² + 2i. Step 4: Term 3: ω²[(1 − i)(-i + ω − 1) − i] = 1 − 2ω² + iω. Step 5: Summing all three terms gives (-2 + 1 + 1) + (2ω² − 2ω²) + i(-1 + ω² + 2 + ω) = i(1 + ω + ω²) = 0.",
+      "solution_steps": [
+        "Step 1: Expand along Row 1 using ω³ = 1 and 1 + ω + ω² = 0:",
+        "Step 2: Term 1: 1 · [1 − (ω² − 1)(-i + ω − 1)] = -2 − i + iω².",
+        "Step 3: Term 2: -(1 + i + ω²)[-(1 − i) + i(ω² − 1)] = 1 + 2ω² + 2i.",
+        "Step 4: Term 3: ω²[(1 − i)(-i + ω − 1) − i] = 1 − 2ω² + iω.",
+        "Step 5: Summing all three terms gives (-2 + 1 + 1) + (2ω² − 2ω²) + i(-1 + ω² + 2 + ω) = i(1 + ω + ω²) = 0."
+      ]
+    },
+    {
+      "id": 13,
+      "topic": "Determinants",
+      "question": "Let A be a 3 × 3 matrix such that det(A) = 5. Then det(2 A⁻¹ adj(Aᵀ)) equals:",
+      "options": {
+        "A": "40",
+        "B": "200",
+        "C": "120",
+        "D": "8"
+      },
+      "answer": "A",
+      "solution": "Step 1: For a 3 × 3 matrix A with det(A) = 5: det(adj(Aᵀ)) = det(adj(A)) = (det(A))² = 25. Step 2: det(2 A⁻¹ adj(Aᵀ)) = 2³ · det(A⁻¹) · det(adj(Aᵀ)) = 8 × (1/5) × 25 = 40.",
+      "solution_steps": [
+        "Step 1: For a 3 × 3 matrix A with det(A) = 5: det(adj(Aᵀ)) = det(adj(A)) = (det(A))² = 25.",
+        "Step 2: det(2 A⁻¹ adj(Aᵀ)) = 2³ · det(A⁻¹) · det(adj(Aᵀ)) = 8 × (1/5) × 25 = 40."
+      ]
+    },
+    {
+      "id": 14,
+      "topic": "Determinants",
+      "question": "For a 3 × 3 matrix A, if det(A) = 4, then the value of det(3 · adj(2 A⁻¹)) is:",
+      "options": {
+        "A": "27 × 2²",
+        "B": "27 × 2⁴",
+        "C": "27 × 2⁶",
+        "D": "3 × 2⁴"
+      },
+      "answer": "A",
+      "solution": "Step 1: Let B = 2 A⁻¹. For order 3, det(B) = 2³ det(A⁻¹) = 8 / 4 = 2. Step 2: det(adj(B)) = (det(B))² = 2² = 4. Step 3: det(3 · adj(B)) = 3³ · det(adj(B)) = 27 × 2².",
+      "solution_steps": [
+        "Step 1: Let B = 2 A⁻¹. For order 3, det(B) = 2³ det(A⁻¹) = 8 / 4 = 2.",
+        "Step 2: det(adj(B)) = (det(B))² = 2² = 4.",
+        "Step 3: det(3 · adj(B)) = 3³ · det(adj(B)) = 27 × 2²."
+      ]
+    },
+    {
+      "id": 15,
+      "topic": "Determinants",
+      "question": "If x, y, z are in AP with common difference d ≠ 0, then det([[x + 1, x + 2, x + 3], [y + 1, y + 2, y + 3], [z + 1, z + 2, z + 3]]) is equal to:",
+      "options": {
+        "A": "d",
+        "B": "2d",
+        "C": "0",
+        "D": "x + y + z"
+      },
+      "answer": "C",
+      "solution": "Step 1: Since x, y, z are in AP, y − x = d and z − y = d. Step 2: Applying R₂ → R₂ − R₁ and R₃ → R₃ − R₂ makes both R₂ and R₃ equal to [d, d, d]. Step 3: With two identical rows, the determinant equals 0.",
+      "solution_steps": [
+        "Step 1: Since x, y, z are in AP, y − x = d and z − y = d.",
+        "Step 2: Applying R₂ → R₂ − R₁ and R₃ → R₃ − R₂ makes both R₂ and R₃ equal to [d, d, d].",
+        "Step 3: With two identical rows, the determinant equals 0."
+      ]
+    },
+    {
+      "id": 16,
+      "topic": "Determinants",
+      "question": "If the system of equations x + y + z = 6, x + 2y + 3z = 10, x + 2y + λz = μ has infinitely many solutions, then:",
+      "options": {
+        "A": "λ = 3, μ = 10",
+        "B": "λ = 3, μ = 9",
+        "C": "λ = 2, μ = 10",
+        "D": "λ = 4, μ = 10"
+      },
+      "answer": "A",
+      "solution": "Step 1: Subtracting Equation 2 from Equation 3 gives (λ − 3)z = μ − 10. Step 2: For infinitely many solutions, both sides must vanish identically: λ = 3 and μ = 10.",
+      "solution_steps": [
+        "Step 1: Subtracting Equation 2 from Equation 3 gives (λ − 3)z = μ − 10.",
+        "Step 2: For infinitely many solutions, both sides must vanish identically: λ = 3 and μ = 10."
+      ]
+    },
+    {
+      "id": 17,
+      "topic": "Limits",
+      "question": "The value of lim_(x → 0) (tan x − sin x) / x³ is:",
+      "options": {
+        "A": "1",
+        "B": "1/2",
+        "C": "0",
+        "D": "2"
+      },
+      "answer": "B",
+      "solution": "Step 1: Rewrite lim_(x → 0) sin x(1 − cos x) / (x³ cos x) = lim_(x → 0) (sin x / x) · ((1 − cos x) / x²) · (1 / cos x). Step 2: Evaluating standard limits gives 1 × (1/2) × 1 = 1/2.",
+      "solution_steps": [
+        "Step 1: Rewrite lim_(x → 0) sin x(1 − cos x) / (x³ cos x) = lim_(x → 0) (sin x / x) · ((1 − cos x) / x²) · (1 / cos x).",
+        "Step 2: Evaluating standard limits gives 1 × (1/2) × 1 = 1/2."
+      ]
+    },
+    {
+      "id": 18,
+      "topic": "Limits",
+      "question": "The value of lim_(x → 0) ((1 + 5x²)^(1/x²) − e⁵) / x² is:",
+      "options": {
+        "A": "-5e⁵/2",
+        "B": "25e⁵/2",
+        "C": "-25e⁵/2",
+        "D": "5e⁵/2"
+      },
+      "answer": "C",
+      "solution": "Step 1: Let y = 5x². Using (1 + y)^(1/y) = e(1 − y/2 + 11y²/24 − ...), we have (1 + y)^(5/y) = e⁵(1 − 5y/2 + ...). Step 2: Limit = lim_(y → 0) [e⁵(1 − 5y/2) − e⁵] / (y/5) = 5 × (-5e⁵/2) = -25e⁵/2.",
+      "solution_steps": [
+        "Step 1: Let y = 5x². Using (1 + y)^(1/y) = e(1 − y/2 + 11y²/24 − ...), we have (1 + y)^(5/y) = e⁵(1 − 5y/2 + ...).",
+        "Step 2: Limit = lim_(y → 0) [e⁵(1 − 5y/2) − e⁵] / (y/5) = 5 × (-5e⁵/2) = -25e⁵/2."
+      ]
+    },
+    {
+      "id": 19,
+      "topic": "Limits",
+      "question": "The limit lim_(x → ∞) ((x + 6) / (x + 1))^(x + 4) equals:",
+      "options": {
+        "A": "e⁴",
+        "B": "e⁵",
+        "C": "e⁶",
+        "D": "e"
+      },
+      "answer": "B",
+      "solution": "Step 1: This is a 1^∞ form: lim_(x → ∞) ((x + 6)/(x + 1))^(x+4) = e^[lim_(x → ∞) (x + 4)(5 / (x + 1))]. Step 2: Since lim_(x → ∞) 5(x + 4)/(x + 1) = 5, the limit equals e⁵.",
+      "solution_steps": [
+        "Step 1: This is a 1^∞ form: lim_(x → ∞) ((x + 6)/(x + 1))^(x+4) = e^[lim_(x → ∞) (x + 4)(5 / (x + 1))].",
+        "Step 2: Since lim_(x → ∞) 5(x + 4)/(x + 1) = 5, the limit equals e⁵."
+      ]
+    },
+    {
+      "id": 20,
+      "topic": "Limits",
+      "question": "The value of lim_(x → 0) (ln(cos x)) / x² is:",
+      "options": {
+        "A": "1/2",
+        "B": "-1/2",
+        "C": "0",
+        "D": "-1"
+      },
+      "answer": "B",
+      "solution": "Step 1: Applying L'Hôpital's Rule (0/0 form): lim_(x → 0) (-sin x / cos x) / (2x) = lim_(x → 0) (-tan x) / (2x) = -1/2.",
+      "solution_steps": [
+        "Step 1: Applying L'Hôpital's Rule (0/0 form): lim_(x → 0) (-sin x / cos x) / (2x) = lim_(x → 0) (-tan x) / (2x) = -1/2."
+      ]
+    },
+    {
+      "id": 21,
+      "topic": "Limits",
+      "question": "The value of lim_(x → 0⁺) (x^(sin x)) is:",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "e",
+        "D": "Does not exist"
+      },
+      "answer": "B",
+      "solution": "Step 1: Let L = lim_(x → 0⁺) x^(sin x). Taking logarithms: ln L = lim_(x → 0⁺) (sin x / x) · (x ln x) = 1 × 0 = 0. Step 2: Therefore, L = e⁰ = 1.",
+      "solution_steps": [
+        "Step 1: Let L = lim_(x → 0⁺) x^(sin x). Taking logarithms: ln L = lim_(x → 0⁺) (sin x / x) · (x ln x) = 1 × 0 = 0.",
+        "Step 2: Therefore, L = e⁰ = 1."
+      ]
+    },
+    {
+      "id": 22,
+      "topic": "Limits",
+      "question": "The value of lim_(x → 0) (√(1 + x + x²) − 1) / x is:",
+      "options": {
+        "A": "1",
+        "B": "1/2",
+        "C": "0",
+        "D": "2"
+      },
+      "answer": "B",
+      "solution": "Step 1: Rationalizing the numerator: lim_(x → 0) (x + x²) / [x(√(1 + x + x²) + 1)] = lim_(x → 0) (1 + x) / (√(1 + x + x²) + 1) = 1/2.",
+      "solution_steps": [
+        "Step 1: Rationalizing the numerator: lim_(x → 0) (x + x²) / [x(√(1 + x + x²) + 1)] = lim_(x → 0) (1 + x) / (√(1 + x + x²) + 1) = 1/2."
+      ]
+    },
+    {
+      "id": 23,
+      "topic": "Limits",
+      "question": "The value of lim_(n → ∞) (1³ + 2³ + ... + n³) / (n⁴ + 1) is:",
+      "options": {
+        "A": "1/4",
+        "B": "1/2",
+        "C": "1",
+        "D": "0"
+      },
+      "answer": "A",
+      "solution": "Step 1: 1³ + 2³ + ... + n³ = [n(n + 1)/2]² = (n⁴ + 2n³ + n²)/4. Step 2: Dividing by (n⁴ + 1) and taking n → ∞ gives the leading coefficient ratio 1/4.",
+      "solution_steps": [
+        "Step 1: 1³ + 2³ + ... + n³ = [n(n + 1)/2]² = (n⁴ + 2n³ + n²)/4.",
+        "Step 2: Dividing by (n⁴ + 1) and taking n → ∞ gives the leading coefficient ratio 1/4."
+      ]
+    },
+    {
+      "id": 24,
+      "topic": "Limits",
+      "question": "The limit lim_(x → 1) (1 − x) tan((πx)/2) equals:",
+      "options": {
+        "A": "π/2",
+        "B": "2/π",
+        "C": "1",
+        "D": "0"
+      },
+      "answer": "B",
+      "solution": "Step 1: Let t = 1 − x. As x → 1, t → 0 and tan(πx/2) = tan(π/2 − πt/2) = cot(πt/2). Step 2: lim_(t → 0) t / tan(πt/2) = (2/π) · lim_(t → 0) [(πt/2) / tan(πt/2)] = 2/π.",
+      "solution_steps": [
+        "Step 1: Let t = 1 − x. As x → 1, t → 0 and tan(πx/2) = tan(π/2 − πt/2) = cot(πt/2).",
+        "Step 2: lim_(t → 0) t / tan(πt/2) = (2/π) · lim_(t → 0) [(πt/2) / tan(πt/2)] = 2/π."
+      ]
+    },
+    {
+      "id": 25,
+      "topic": "Derivatives",
+      "question": "The derivative of y = tan⁻¹((√(1 + x²) + √(1 − x²)) / (√(1 + x²) − √(1 − x²))) with respect to x for 0 < |x| < 1 is:",
+      "options": {
+        "A": "x / √(1 − x⁴)",
+        "B": "-x / √(1 − x⁴)",
+        "C": "1 / (2√(1 − x⁴))",
+        "D": "-1 / (2√(1 − x⁴))"
+      },
+      "answer": "B",
+      "solution": "Step 1: Substitute x² = cos 2θ. Then √(1 + x²) = √2 cos θ and √(1 − x²) = √2 sin θ. Step 2: y = tan⁻¹((cos θ + sin θ)/(cos θ − sin θ)) = tan⁻¹(tan(π/4 + θ)) = π/4 + (1/2)cos⁻¹(x²). Step 3: Differentiating: dy/dx = (1/2) · (-1 / √(1 − x⁴)) · 2x = -x / √(1 − x⁴).",
+      "solution_steps": [
+        "Step 1: Substitute x² = cos 2θ. Then √(1 + x²) = √2 cos θ and √(1 − x²) = √2 sin θ.",
+        "Step 2: y = tan⁻¹((cos θ
