@@ -1,13 +1,4 @@
-{
-  "title": "EAPCET Mathematics Mock Question Paper (80 MCQs — High Difficulty)",
-  "total_questions": 80,
-  "maximum_marks": 80,
-  "duration_minutes": 90,
-  "marking_scheme": {
-    "correct": 1,
-    "incorrect": 0,
-    "unattempted": 0
-  },
+
   "questions": [
     {
       "id": 1,
