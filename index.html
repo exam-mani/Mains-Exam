@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JEE Main Exam</title>
+<style>
+    body {
+        font-family: sans-serif;
+        margin: 20px;
+        padding: 0;
+    }
+    .container {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    .question-box {
+        border: 1px solid #ccc;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+    }
+    .options label {
+        display: block;
+        margin: 10px 0;
+        cursor: pointer;
+    }
+    .nav-buttons {
+        display: flex;
+        justify-content: space-between;
+    }
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>JEE Main Exam</h2>
+    <div id="question-container" class="question-box">
+        <!-- ప్రశ్నలు ఇక్కడ JS ద్వారా లోడ్ అవుతాయి -->
+    </div>
+    <div class="nav-buttons">
+        <button onclick="prevQuestion()">మునుపటి</button>
+        <button onclick="saveAnswer()">సమాధానం సేవ్ చేయి</button>
+        <button onclick="nextQuestion()">తర్వాతి</button>
+    </div>
+</div>
+
+<script>
+    let questions = [];
+    let currentQuestionIndex = 0;
+
+    // ఫైల్ నుండి ప్రశ్నలను లోడ్ చేసే ఫంక్షన్
+    async function loadQuestions() {
+        try {
+            const response = await fetch('questions.json');
+            questions = await response.json();
+            showQuestion(cu\
+            showQuestion(currentQuestionIndex);
+        } catch (error) {
+            console.error(' ప్రశ్నలను లోడ్ చేయడంలో లోపం:', error);
+        }
+    }
+
+    // ప్రశ్నను స్క్రీన్‌పై చూపించే ఫంక్షన్
+    function showQuestion(index) {
+        const container = document.getElementById('question-container');
+        if (questions.length === 0) {
+            container.innerHTML = '<p>ప్రశ్నలు అందుబాటులో లేవు.</p>';
+            return;
+        }
+        const q = questions[index];
+        container.innerHTML = `
+            <p><strong>ప్రశ్న ${index + 1}:</strong> ${q.question}</p>
+            <div class="options">
+                <label><input type="radio" name="q${index}" value="a"> A) ${q.options.a}</label>
+                <label><input type="radio" name="q${index}" value="b"> B) ${q.options.b}</label>
+                <label><input type="radio" name="q${index}" value="c"> C) ${q.options.c}</label>
+                <label><input type="radio" name="q${index}" value="d"> D) ${q.options.d}</label>
+            </div>
+        `;
+    }
+
+    function nextQuestion() {
+        if (currentQuestionIndex < questions.length - 1) {
+            currentQuestionIndex++;
+            showQuestion(currentQuestionIndex);
+        }
+    }
+
+    function prevQuestion() {
+        if (currentQuestionIndex > 0) {
+            currentQuestionIndex--;
+            showQuestion(currentQuestionIndex);
+        }
+    }
+
+    function saveAnswer() {
+        alert("సమాధానం సేవ్ చేయబడింది.");
+    }
+
+    window.onload = loadQuestions;
+</script>
+
+</body>
+</html>
