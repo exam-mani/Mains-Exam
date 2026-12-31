@@ -57,7 +57,7 @@
     // ఫైల్ నుండి ప్రశ్నలను లోడ్ చేసే ఫంక్షన్
     async function loadQuestions() {
         try {
-            const response = await fetch('questions.json');
+            const response = await fetch('question1.json');
             questions = await response.json();
             showQuestion(cu\
             showQuestion(currentQuestionIndex);
