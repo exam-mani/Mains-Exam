@@ -1,10 +1,35 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<title>Admin Panel</title>
+</head>
+<body>
+
 <div id="admin-panel">
-  <h3>Admin Panel</h3>
-
-  <button onclick="downloadResults()">ఫలితాల డౌన్‌లోడ్</button>
-
-  <br><br>
-
-  <label for="upload-question">ప్రశ్నపత్రం అప్‌లోడ్:</label>
-  <input type="file" id="upload-question" accept=".json">
+    <h3>Admin Panel</h3>
+    <button onclick="downloadResults()">ఫలితాల డౌన్‌లోడ్</button>
+    <br><br>
+    <label for="upload-question">ప్రశ్నల అప్‌లోడ్:</label>
+    <input type="file" id="upload-question" accept=".json">
+    <button onclick="uploadQuestions()">అప్‌లోడ్ చేయి</button>
 </div>
+
+<script>
+function downloadResults() {
+    alert("ఫలితాలు డౌన్‌లోడ్ అవుతున్నాయి...");
+}
+
+function uploadQuestions() {
+    const fileInput = document.getElementById('upload-question');
+    const file = fileInput.files[0];
+    if (file) {
+        alert(file.name + " అప్‌లోడ్ అవుతోంది...");
+    } else {
+        alert("దయచేసి ఒక JSON ఫైల్‌ని ఎంచుకోండి.");
+    }
+}
+</script>
+
+</body>
+</html>
