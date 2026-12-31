@@ -427,18 +427,28 @@
         "Step 2: lim_(t → 0) t / tan(πt/2) = (2/π) · lim_(t → 0) [(πt/2) / tan(πt/2)] = 2/π."
       ]
     },
-    {
-      "id": 25,
-      "topic": "Derivatives",
-      "question": "The derivative of y = tan⁻¹((√(1 + x²) + √(1 − x²)) / (√(1 + x²) − √(1 − x²))) with respect to x for 0 < |x| < 1 is:",
-      "options": {
-        "A": "x / √(1 − x⁴)",
-        "B": "-x / √(1 − x⁴)",
-        "C": "1 / (2√(1 − x⁴))",
-        "D": "-1 / (2√(1 − x⁴))"
-      },
-      "answer": "B",
-      "solution": "Step 1: Substitute x² = cos 2θ. Then √(1 + x²) = √2 cos θ and √(1 − x²) = √2 sin θ. Step 2: y = tan⁻¹((cos θ + sin θ)/(cos θ − sin θ)) = tan⁻¹(tan(π/4 + θ)) = π/4 + (1/2)cos⁻¹(x²). Step 3: Differentiating: dy/dx = (1/2) · (-1 / √(1 − x⁴)) · 2x = -x / √(1 − x⁴).",
+          },
+      "answer": "A",
+      "solution": "Step 1: Volume = |[u  v  w]| = |det([[1, 1, 1], [1, -1, 1], [1, 2, -1]])| = |1(1 − 2) − 1(-1 − 1) + 1(2 + 1)| = |-1 + 2 + 3| = 4.",
       "solution_steps": [
-        "Step 1: Substitute x² = cos 2θ. Then √(1 + x²) = √2 cos θ and √(1 − x²) = √2 sin θ.",
-        "Step 2: y = tan⁻¹((cos θ
+        "Step 1: Volume = |[u  v  w]| = |det([[1, 1, 1], [1, -1, 1], [1, 2, -1]])| = |1(1 − 2) − 1(-1 − 1) + 1(2 + 1)| = |-1 + 2 + 3| = 4."
+      ]
+    },
+    {
+      "id": 39,
+      "topic": "Vector Algebra",
+      "question": "If a = 2i + j − 2k and b = i + j, then the scalar projection of a on b is:",
+      "options": {
+        "A": "3/√2",
+        "B": "3/2",
+        "C": "√2/3",
+        "D": "1/√2"
+      },
+      "answer": "A",
+      "solution": "Step 1: Scalar projection of a on b = (a · b) / |b| = (2(1) + 1(1) − 2(0)) / √(1² + 1²) = 3 / √2.",
+      "solution_steps": [
+        "Step 1: Scalar projection of a on b = (a · b) / |b| = (2(1) + 1(1) − 2(0)) / √(1² + 1²) = 3 / √2."
+      ]
+    }
+  ]
+}
